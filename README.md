@@ -17,6 +17,7 @@ In races, Midnight Club II steps its physics once per frame with the real frame 
 - [Troubleshooting](#troubleshooting)
 - [Reading the log](#reading-the-log)
 - [Building from source](#building-from-source)
+- [How MC2FrameFix is made](#how-mc2framefix-is-made)
 - [License](#license)
 
 ---
@@ -155,6 +156,10 @@ i686-w64-mingw32-g++ -std=c++17 -O2 -shared -s -static-libgcc -static-libstdc++ 
 ```
 
 The header comment in `MC2FrameFix.cpp` has the game addresses and the full reverse-engineering notes.
+
+## How MC2FrameFix is made
+
+MC2FrameFix is built with AI assistance for reverse engineering the game's executable and writing a good part of the code. I direct the changes, review them and test them in the actual game on Windows and Wine, with EXE checks, logging and crash diagnostics.
 
 ## License
 
